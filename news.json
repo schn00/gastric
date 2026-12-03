@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:43:20.424755+00:00",
+ "updated": "2026-12-03T12:23:20.120914+00:00",
  "items": [
   {
    "title": "FDA Grants Priority Review for Gastric Cancer Drug",
@@ -8,6 +8,14 @@
    "published": "2026-12-02T07:33:17+00:00",
    "blurb": "FDA Grants Priority Review for Gastric Cancer Drug Wisevoter",
    "first_seen": "2026-12-02T07:43:20.423709+00:00"
+  },
+  {
+   "title": "Blocking cancer cells’ ‘don’t eat me’ signal shows promise in advanced gastric cancer",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PTkx5SXo4S09fbU5Tbm5aX1NyV0pnQ0NRUDQ2UGl3Z24xM2NFenlaRU1kbWl1elkwVVo0WFU1UUVxcjRwUDNNVU9FMVJRbFNqTTJST3dZWVhCelowRjVmMEp2MG1odXkwQnBMUFZ30gFyQVVfeXFMTzVsYmVNaFYwY05VaENOTXJLamNGeGEtVmk3WlFuZTh0V0hLYzhncEE5NDBfcmE4Wl8yU0N0YTJTeXREQjZfR3N1d0EwM20tb3dlRHJBVnJYRUZGNnhjN0JDRzF6U3RsR19kOFVhNWZnX053?oc=5",
+   "source": "Korea Biomedical Review",
+   "published": "2026-12-02T04:08:26+00:00",
+   "blurb": "Blocking cancer cells’ ‘don’t eat me’ signal shows promise in advanced gastric cancer Korea Biomedical Review",
+   "first_seen": "2026-12-03T12:23:20.118492+00:00"
   },
   {
    "title": "A study in Spain detects more gastric cancer before the age of 50 and a sharp increase in cases in the advanced stage",
@@ -27,22 +35,16 @@
    "first_seen": "2026-11-26T19:27:45.401476+00:00"
   },
   {
-   "title": "Recon: Sanofi to buy Insmed for $41B; FDA approves treatments for advanced stomach cancer, muscular dystrophy",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMnJJMm5hX05mUmVldjd0MW80eXBENlFRa1JJUEdMY3p2aWdjTWFHb0YyN1h4czloUW1mR29PaG5fLVRxbVAxa1ZEQkNkX0hrZVAyYkpUbUNIdmZxb0tJNElENDZQN0lWMnRIMC1nLWUyNUZDYnB0emxMNjMzTmlzdG81WkdQVzJEbTlVMWRiSms3NUxEYjJQQ2x5QjU2N0tDYUE1ZlFrc1dySk5QSXBHRS1aTEVfN0ZZVmxaWXpYbnRRSk9FT0lfWHFmUjhDeWhsamhvQkUzdw?oc=5",
-   "source": "RAPS",
-   "published": "2026-11-24T17:17:00+00:00",
-   "blurb": "Recon: Sanofi to buy Insmed for $41B; FDA approves treatments for advanced stomach cancer, muscular dystrophy RAPS",
-   "first_seen": "2026-11-24T20:33:14.376178+00:00"
-  },
-  {
    "title": "US FDA approves Cogent's combination treatment for advanced stomach cancer",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3VwcDBiRHhiU2pwbmR4NHpHUlRUM2xvVE1sZ3htS1FpajZ5S3VVM2ZHQVRTdkhZOVU2eHpHRHVLVnZxbzlIT1NnYlMzUG5LY2pqVDBCV3FKcHU0Y2NnaDkxY3cycVdhMnhWRmFjQUJ6bHI3SXlra2VpcVFLbWw1SXl3VVNPUDRLdHFNTUlNV2R3VmlSTVpoZHJmMjZLbWt6QWw2SmpoQWowMnprSzU2SjdYVUVWcVhfSVVlcnViZw?oc=5",
    "source": "Reuters",
-   "published": "2026-11-24T14:19:07+00:00",
+   "published": "2026-11-24T14:18:06+00:00",
    "blurb": "US FDA approves Cogent's combination treatment for advanced stomach cancer Reuters",
    "first_seen": "2026-11-24T20:33:14.376178+00:00",
    "also_in": [
     "KFGO",
+    "TradingView",
+    "WTVB",
     "Yahoo",
     "marketscreener.com"
    ]
@@ -54,6 +56,14 @@
    "published": "2026-11-24T14:11:43+00:00",
    "blurb": "US FDA approves Cogent Biosciences' combination treatment for advanced stomach cancer TradingView",
    "first_seen": "2026-11-27T19:23:55.543388+00:00"
+  },
+  {
+   "title": "Recon: Sanofi to buy Insmed for $41B; FDA approves treatments for advanced stomach cancer, muscular dystrophy",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMnJJMm5hX05mUmVldjd0MW80eXBENlFRa1JJUEdMY3p2aWdjTWFHb0YyN1h4czloUW1mR29PaG5fLVRxbVAxa1ZEQkNkX0hrZVAyYkpUbUNIdmZxb0tJNElENDZQN0lWMnRIMC1nLWUyNUZDYnB0emxMNjMzTmlzdG81WkdQVzJEbTlVMWRiSms3NUxEYjJQQ2x5QjU2N0tDYUE1ZlFrc1dySk5QSXBHRS1aTEVfN0ZZVmxaWXpYbnRRSk9FT0lfWHFmUjhDeWhsamhvQkUzdw?oc=5",
+   "source": "RAPS",
+   "published": "2026-11-24T08:00:00+00:00",
+   "blurb": "Recon: Sanofi to buy Insmed for $41B; FDA approves treatments for advanced stomach cancer, muscular dystrophy RAPS",
+   "first_seen": "2026-11-24T20:33:14.376178+00:00"
   },
   {
    "title": "Dual-Target Immunotherapy Combination Exceeds China Cost-Effectiveness Threshold in Advanced Gastric Cancer",
@@ -159,15 +169,10 @@
    "source": "Targeted Onc",
    "published": "2026-11-19T16:05:30+00:00",
    "blurb": "FDA Grants Priority Review to Sonesitatug Vedotin in CLDN18.2+ Gastric Cancer Targeted Onc",
-   "first_seen": "2026-11-19T18:55:36.013066+00:00"
-  },
-  {
-   "title": "FDA Grants Priority Review to Sonesitatug Vedotin for Advanced Gastric Cancer",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1T0RVaVBSU2d4YnVKUXkycmlVTVhHY1p3YUNUNkNfMkNDN2dlZG9JcmxCdFQ2LUlWZXZGRFVCUHV3djVmUi1PdHVzWXppTVVveTUxQ1hyMkI4VDlXd1V0dEVKX3BZNGFEcEM5MFl3NlFENWZvblpDMkRvTC1lMEE?oc=5",
-   "source": "Oncodaily",
-   "published": "2026-11-19T13:58:20+00:00",
-   "blurb": "FDA Grants Priority Review to Sonesitatug Vedotin for Advanced Gastric Cancer Oncodaily",
-   "first_seen": "2026-11-19T18:55:36.013066+00:00"
+   "first_seen": "2026-11-19T18:55:36.013066+00:00",
+   "also_in": [
+    "Targeted Oncology"
+   ]
   },
   {
    "title": "AstraZeneca’s cancer drug gets FDA priority review for gastric cancer",
@@ -184,6 +189,14 @@
    "source": "StreetInsider",
    "published": "2026-11-19T12:04:19+00:00",
    "blurb": "FDA grants priority review to AstraZeneca's Sone-Ve for gastric cancer StreetInsider",
+   "first_seen": "2026-11-19T18:55:36.013066+00:00"
+  },
+  {
+   "title": "FDA Grants Priority Review to Sonesitatug Vedotin for Advanced Gastric Cancer",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1T0RVaVBSU2d4YnVKUXkycmlVTVhHY1p3YUNUNkNfMkNDN2dlZG9JcmxCdFQ2LUlWZXZGRFVCUHV3djVmUi1PdHVzWXppTVVveTUxQ1hyMkI4VDlXd1V0dEVKX3BZNGFEcEM5MFl3NlFENWZvblpDMkRvTC1lMEE?oc=5",
+   "source": "Oncodaily",
+   "published": "2026-11-19T08:00:00+00:00",
+   "blurb": "FDA Grants Priority Review to Sonesitatug Vedotin for Advanced Gastric Cancer Oncodaily",
    "first_seen": "2026-11-19T18:55:36.013066+00:00"
   },
   {
