@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:41:13.260793+00:00",
+ "updated": "2026-12-16T19:50:04.589887+00:00",
  "items": [
   {
    "title": "Biomarkers Shape First-Line Choices in Metastatic Gastric Cancer",
@@ -731,6 +731,15 @@
    "first_seen": "2026-10-23T14:47:35.306953+00:00"
   },
   {
+   "title": "FDA Approves Companion Diagnostics for Zanidatamab-Eligible Gastroesophageal Adenocarcinoma",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmU2WmNWQV92OEtkTkR0S19GVWV0M2JvUGRIT18wdjJmZEc4Unl2a3NRNzY2aERnRFBkNmt2bUYtMXFRSkxLZzQ3M3F5QXVPMllsT1pwVEJTTENVOE5FUlBGVS1IZzlMeVpHM1RMLVBSYkw0cnhrQ1RhbU9Pd0dBbFZvWXlJay1RTzBZVE1CWXdTM1B2WWc1cFFGdnpxRnpGWXM5cGlLUHU2a2hhcUcySmFsOGQ1MHJMZEVXdHprZXNRUQ?oc=5",
+   "source": "Targeted Oncology",
+   "published": "2026-08-27T07:00:00+00:00",
+   "blurb": "FDA Approves Companion Diagnostics for Zanidatamab-Eligible Gastroesophageal Adenocarcinoma Targeted Oncology",
+   "relax_title_rule": true,
+   "first_seen": "2026-12-16T19:50:04.587429+00:00"
+  },
+  {
    "title": "Jazz scores front-line gastric cancer nod from FDA for ‘practice-changing’ Ziihera",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWdGeHJQakhSZ1BVNEpvci1kdW5JdkFIU3JPd3ZiaDF6anBQUXdOSnQ2Ym9YamRRZGNuczJIR2dReEVOQXhzc2xmclZDUlRpLXgtaEpOUUJnbHhrSEU1c3RvQVBIWmo0bG1BLV9PZnVocGpBVWhvT19LRVBGRklxMGdVTnpXMzg4eW1ueDJYQkxwelNnXzI2dEhpb3FwcjBpVmtrZVNVSmg4d01wUFE?oc=5",
    "source": "BioSpace",
@@ -1131,14 +1140,6 @@
    "also_in": [
     "verahealth.ai"
    ]
-  },
-  {
-   "title": "Probable Metastatic Right Ventricular Outflow Tract Mass in Gastric Cancer - Cardio-Oncology Bulletin",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnbmQzQzlfSkNGS0JTeVZzUkM4UEZhS2FucmJGUmRPVnVhRWVtb1N6bjE2QkJvSlM3OExVSlNHcWp6ckFBN0xhSFoxMnNGRHg4ZFlLck0tRk5RaG56Yy05TDhGU0tpN2tXZnVlNA?oc=5",
-   "source": "Oncodaily",
-   "published": "2026-06-19T07:00:00+00:00",
-   "blurb": "Probable Metastatic Right Ventricular Outflow Tract Mass in Gastric Cancer - Cardio-Oncology Bulletin Oncodaily",
-   "first_seen": "2026-11-02T01:22:50.198316+00:00"
   }
  ]
 }
