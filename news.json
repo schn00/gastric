@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:04:18.116719+00:00",
+ "updated": "2026-12-19T15:24:39.080868+00:00",
  "items": [
   {
    "title": "Advanced Disease Common Among Staged Pregnancy-Associated Gastric Cancer Cases",
@@ -763,7 +763,10 @@
    "published": "2026-08-27T07:00:00+00:00",
    "blurb": "FDA Approves Companion Diagnostics for Zanidatamab-Eligible Gastroesophageal Adenocarcinoma Targeted Oncology",
    "relax_title_rule": true,
-   "first_seen": "2026-12-16T19:50:04.587429+00:00"
+   "first_seen": "2026-12-16T19:50:04.587429+00:00",
+   "also_in": [
+    "Targeted Onc"
+   ]
   },
   {
    "title": "Jazz scores front-line gastric cancer nod from FDA for ‘practice-changing’ Ziihera",
@@ -1135,36 +1138,6 @@
    "first_seen": "2026-09-13T03:53:04.759125+00:00",
    "also_in": [
     "nature.com"
-   ]
-  },
-  {
-   "title": "China Approves World's First CAR-T Therapy for Solid Tumors, Targeting Advanced Gastric Cancer",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VR0xQX3FXQkpPOWVMX1NtR05vcHV3R01Id2VHWGRnY1RYS0lvd284NjlLSS1SS1FNOU1ib1FRdDFlTGxmRVFhR1pONDdsM0tjXzlsbGpwNUh5RVpVZnN4bVdabE5YX29NOUtYNW1SbWhVbnVMVVE?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-06-22T07:00:00+00:00",
-   "blurb": "China Approves World's First CAR-T Therapy for Solid Tumors, Targeting Advanced Gastric Cancer finance.biggo.com",
-   "first_seen": "2026-09-13T03:53:04.759125+00:00"
-  },
-  {
-   "title": "China’s NMPA Approves First CAR T-Cell Therapy for CLDN18.-2+, HER2– Advanced Gastric/GEJ Adenocarcinoma",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVzBxTm9PeUZOaV9kdXdRZGJTQ216aXM4cEVFODhvVnJpR0w5eVptanRwNDNxWmg5RjZIX2NjR1p3VWpLemVGQ2k4VENONXVWemVXdDRROENxYmpSVi1uVGs0QWVRTWdFd2JXT28wOGZ4eEh2VXN0UHkyalNwdU5kOHBKckYzdmc1T2wxb2Noc2h5cmZEaXFKZk5pekV2ejUwc2lDcXlVTTBTeEZoUmkxdDNyZzhOenNxM2RFdTBtNkRRN3pVbUJ6SlZR?oc=5",
-   "source": "onclive.com",
-   "published": "2026-06-22T07:00:00+00:00",
-   "blurb": "China’s NMPA Approves First CAR T-Cell Therapy for CLDN18.-2+, HER2– Advanced Gastric/GEJ Adenocarcinoma onclive.com",
-   "first_seen": "2026-09-15T16:15:38.093526+00:00",
-   "also_in": [
-    "OncLive"
-   ]
-  },
-  {
-   "title": "Locally advanced gastric cancer: Adding neoadjuvant radiotherapy to perioperative XELOX improves DFS and OS",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPODdvdThDaGZIODJTdWtDYkxnRlVxNzFsN2ZwNHd0QkRFRklLV2QtQS0xLW9aWGRkNTVQc3huS3pQeHYxY3pGbDEyU096dUdHRTE5WlpWSkVDQW9hZjZIcHllUW1tbXQ0bGpsZndsbHFTeHFSZklDTmV1ZWlrVU1oRThvUUJSUktyTmVBSkRFUzZmUGk2X2VURUlua0xFQnd3T29XOUtvYzFRNzZ0djN3?oc=5",
-   "source": "Vera Health",
-   "published": "2026-06-22T05:29:44+00:00",
-   "blurb": "Locally advanced gastric cancer: Adding neoadjuvant radiotherapy to perioperative XELOX improves DFS and OS Vera Health",
-   "first_seen": "2026-09-13T03:53:04.759125+00:00",
-   "also_in": [
-    "verahealth.ai"
    ]
   }
  ]
